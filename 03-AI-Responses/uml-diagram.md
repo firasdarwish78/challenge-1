@@ -6,7 +6,6 @@
 
 ## UML Class Diagram
 
-![Room Booking UML Diagram](chatgbtuml.svg)
 ## 1. PlantUML Class Diagram
 
 The diagram below models users, administrators, rooms, bookings, authentication, and booking coordination.
