@@ -4,6 +4,9 @@
 ## 1. ChatGPT
 # Room Booking Application — UML Class Diagram
 
+## UML Class Diagram
+
+![Room Booking UML Diagram](images/chatgbtuml.svg)
 ## 1. PlantUML Class Diagram
 
 The diagram below models users, administrators, rooms, bookings, authentication, and booking coordination.
