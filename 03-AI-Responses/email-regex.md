@@ -527,7 +527,7 @@ It also cannot tell who controls an address. To check that, send a confirmation 
 | All required points included | x | x | x |
 | All division and merge steps shown | x | x | x |
 | Code runs without errors |x| | |
-| Expected results match actual results | x | x | x|
+| Expected results match actual results | x | | |
 | Limitations explained | x | x | x |
 | Easy for a beginner to understand |x | x | x |
 
