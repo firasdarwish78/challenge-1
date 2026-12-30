@@ -597,5 +597,25 @@ Its main drawback is that sorting arrays this way needs extra memory.
 
 
 ## Team Observations
-Record the differences between the three responses.
+##  Team Observations and Overall Comparison
+
+After testing ChatGPT, Google Gemini and Claude on the four assigned tasks, our team compared their responses based on accuracy, clarity, completeness, organization and usefulness.
+
+We observed that all three AI assistants were capable of generating useful results, but there were differences in the way they understood instructions, organized information and presented their solutions.
+
+- **ChatGPT:** Provided structured and understandable explanations, particularly for technical concepts and step-by-step tasks. Its responses were generally easy to follow and useful as a starting point for solving problems.
+- **Google Gemini:** Generated relevant answers and offered useful explanations. However, the level of detail and organization varied depending on the task, meaning some responses required additional checking or refinement.
+- **Claude:** Produced well-organized, detailed and coherent responses. It followed the requested instructions effectively and presented technical information in a clear way. Its explanations were particularly useful for understanding the tasks and reviewing the generated solutions.
+
+### Overall Winner: Claude
+
+Based on our team's comparison, we selected **Claude as the overall winner** because of its clarity, structured presentation, detailed explanations and ability to address the requirements of the tasks.
+
+We found that Claude offered a strong balance between understanding the instructions and presenting information in an organized and readable format. This made its responses useful across the four different tasks.
+
+However, we also recognized that no AI assistant is completely reliable. The generated answers still require human verification, especially for programming code, regular expressions, algorithm complexity and UML relationships.
+
+### Final Conclusion
+
+This experiment demonstrated that choosing an AI assistant depends on the type of task and the quality of the expected result. Although Claude was our overall preferred tool, ChatGPT and Gemini also provided valuable contributions. We concluded that AI tools should support human work rather than replace critical thinking, testing and independent verification.
 
