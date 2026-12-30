@@ -8,6 +8,9 @@
 
 The diagram below models users, administrators, rooms, bookings, authentication, and booking coordination.
 
+## UML Class Diagram
+
+![Room Booking Application UML Diagram](chatgbt uml.svg)
 ```plantuml
 @startuml
 skinparam classAttributeIconSize 0
