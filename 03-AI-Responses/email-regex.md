@@ -510,5 +510,28 @@ It also cannot tell who controls an address. To check that, send a confirmation 
 
 
 ## Team Observations
-Record the differences between the three responses.
+# Team Observations: Claude vs ChatGPT vs Gemini
+
+> **Note:** This is Claude's opinion about general tendencies. Claude has not seen the ChatGPT or Gemini responses for this task, and it is one of the three tools compared. Check each point against the real responses before submitting.
+
+| Area | Claude | ChatGPT | Gemini |
+|---|---|---|---|
+| Explanation style | Structured and detailed | Friendly and easy to follow | Concise overview, often with headings |
+| Formatting | Tables and code blocks | Lists and headings | Headings and bullet points |
+| Possible weakness | Can be long for beginners | Can add extra text | Can vary in depth |
+
+## What to Check in the Real Responses
+
+| Check | Claude | ChatGPT | Gemini |
+|---|---|---|---|
+| All required points included | | | |
+| All division and merge steps shown | | | |
+| Code runs without errors | | | |
+| Expected results match actual results | | | |
+| Limitations explained | | | |
+| Easy for a beginner to understand | | | |
+
+## Our Team's Conclusion
+
+_Write which response was best and why, after testing all three._
 
