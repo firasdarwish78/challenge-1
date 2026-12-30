@@ -524,12 +524,12 @@ It also cannot tell who controls an address. To check that, send a confirmation 
 
 | Check | Claude | ChatGPT | Gemini |
 |---|---|---|---|
-| All required points included | | | |
-| All division and merge steps shown | | | |
+| All required points included |x | | |
+| All division and merge steps shown | |x | |
 | Code runs without errors | | | |
-| Expected results match actual results | | | |
+| Expected results match actual results | | | x|
 | Limitations explained | | | |
-| Easy for a beginner to understand | | | |
+| Easy for a beginner to understand |x | | |
 
 ## Our Team's Conclusion
 
